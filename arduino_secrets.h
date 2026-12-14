@@ -1,2 +1,2 @@
-#define SECRET_OPTIONAL_PASS "welcome?"
-#define SECRET_SSID "NiriPhone"
+#define SECRET_OPTIONAL_PASS ""
+#define SECRET_SSID ""
